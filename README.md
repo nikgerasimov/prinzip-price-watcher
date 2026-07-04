@@ -162,8 +162,6 @@ dotnet test
 
 ## Git-репозиторий
 
-После публикации на GitHub укажите ссылку в сопроводительном письме для HR, например:
-
 `https://github.com/<username>/prinzip-price-watcher`
 
 ## Структура проекта
@@ -173,5 +171,4 @@ src/PrinzipPriceWatcher.Api/   — Web API, парсер, фоновая про�
 tests/                         — unit-тесты парсера
 Dockerfile
 docker-compose.yml
-COVER_LETTER.md                — сопроводительное письмо
 ```
