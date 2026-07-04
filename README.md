@@ -162,7 +162,7 @@ dotnet test
 
 ## Git-репозиторий
 
-`https://github.com/<username>/prinzip-price-watcher`
+`https://github.com/nikgerasimov/prinzip-price-watcher`
 
 ## Структура проекта
 
